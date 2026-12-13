@@ -1,5 +1,7 @@
 # Lords & Domains
 
+**[Play in your browser](https://mitchell-d00.github.io/Lords-and-Domains/)**
+
 Two strategy games in one little HTML file, set in the same world.
 
 - **Lords & Domains** is the hidden-Lord board game. It takes its ideas from games like Stratego, but it's built around alliances, bluffs and betrayals. Each domain hides its Lord among its own pieces, and you have to find theirs before they find yours.
